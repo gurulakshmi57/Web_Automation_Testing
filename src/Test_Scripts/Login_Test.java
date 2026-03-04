@@ -15,7 +15,7 @@ public class Login_Test {
 	   {
 		   System.out.println(rollno+" "+name+" "+college);
 	   }  
-	
+
 	//Test class to show the values of objects  
 	 public static void main(String args[]){  
 		 Login_Test s1 = new Login_Test(111,"Karan");  
