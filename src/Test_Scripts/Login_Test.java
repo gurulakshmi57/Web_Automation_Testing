@@ -23,7 +23,6 @@ public class Login_Test {
 		 Login_Test s2 = new Login_Test(222,"Aryan");  
 	 //we can change the college of all objects by the single line of code  
 	 //Student.college="BBDIT";  
-		 
 	 s1.display();  
 	 s2.display();  
 	 }  
