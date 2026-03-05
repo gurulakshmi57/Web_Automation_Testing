@@ -24,6 +24,7 @@ public class Login_Test {
 		 
 	 //we can change the college of all objects by the single line of code  
 	 //Student.college="BBDIT";  
+		 
 	 s1.display();  
 	 s2.display();  
 	 }  
